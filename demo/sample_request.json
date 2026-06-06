@@ -1,0 +1,55 @@
+{
+  "config": { "pageContentHeight": 1001 },
+  "elements": [
+    {
+      "id": "ligne-1",
+      "calculatedHeight": 400,
+      "data": {
+        "designation": "Prestation de conseil",
+        "qty": 2,
+        "unitPrice": 500,
+        "total": 1000
+      }
+    },
+    {
+      "id": "ligne-2",
+      "calculatedHeight": 350,
+      "data": {
+        "designation": "Developpement feature X",
+        "qty": 5,
+        "unitPrice": 350,
+        "total": 1750
+      }
+    },
+    {
+      "id": "ligne-3",
+      "calculatedHeight": 450,
+      "data": {
+        "designation": "Maintenance corrective (description tres longue qui prend plusieurs lignes dans le PDF)",
+        "qty": 1,
+        "unitPrice": 800,
+        "total": 800
+      }
+    },
+    {
+      "id": "ligne-4",
+      "calculatedHeight": 200,
+      "data": {
+        "designation": "Livraison et deploiement",
+        "qty": 1,
+        "unitPrice": 200,
+        "total": 200
+      }
+    },
+    {
+      "id": "ligne-5",
+      "calculatedHeight": 300,
+      "data": {
+        "designation": "Formation equipe (3 jours)",
+        "qty": 3,
+        "unitPrice": 400,
+        "total": 1200
+      }
+    }
+  ]
+}

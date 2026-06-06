@@ -1,0 +1,24 @@
+{
+  "name": "paginationapi",
+  "version": "1.0.0",
+  "description": "API de pagination PDF déterministe basée sur la hauteur dynamique des éléments",
+  "license": "ISC",
+  "author": "KONVELBO Samuel",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "dev": "nodemon main.js",
+    "test": "jest --coverage --forceExit",
+    "test:watch": "jest --watch"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "find-up": "^4.1.0",
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.4",
+    "supertest": "^7.0.0"
+  }
+}
